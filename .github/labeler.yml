@@ -1,0 +1,22 @@
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - '.github/workflows/**'
+          - '.github/actions/**'
+          - '.github/labeler.yml'
+
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - '*.md'
+
+site:
+  - changed-files:
+      - any-glob-to-any-file:
+          - '_includes/**'
+          - '_config.yml'
+
+assets:
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'assets/**'
